@@ -1,0 +1,8 @@
+Django
+psycopg2-binary
+dj-database-url
+python-dotenv
+djangorestframework
+transformers 
+torch
+django-cors-headers
